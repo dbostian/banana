@@ -43,13 +43,13 @@ A) Stop, you're hurting my peelings.
 ## Construction
 
 ### Printed Parts
-- [ ] 1x split_a.stl - [https://github.com/dbostian/banana/blob/main/stls/split_a.stl](https://github.com/dbostian/banana/blob/main/stls/split_a.stl)
-- [ ] 1x split_b.stl - [https://github.com/dbostian/banana/blob/main/stls/split_b.stl](https://github.com/dbostian/banana/blob/main/stls/split_b.stl)
+- [ ] 1x [split_a.stl](stls/split_a.stl)
+- [ ] 1x [split_b.stl](stls/split_b.stl) or [split_b_usbc.stl](stls/split_b_usbc.stl)
 
 ### Hardware
 - [ ] 8x Switches - Cherry MX or compatible.
 - [ ] 8x Keycaps
-- [ ] 1x Pro Micro
+- [ ] 1x Pro Micro shaped microcontroller
 - [ ] 2x M3 x 12mm Socket Cap Machine Screw
 - [ ] 2x M3 Heatset Threaded Inserts
 - [ ] Sticker (optional)
